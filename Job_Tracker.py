@@ -10,7 +10,8 @@ from delete_job import delete_job
 from update_job import update_job
 all_jobs=[]
 all_jobs=load()
-while True:    
+while True: 
+        print("-----------------------------------------")   
         print("\n1) Add job\n""2) View jobs\n""3) Search job\n""4) Update job\n""5) Delete job\n""6) Exit\n")
         try:
             option=int(input("Choose a number: "))

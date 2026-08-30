@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-path=Path("data.json")
+path=Path("Job Tracker/data.json")
 
 def save_file(all_jobs):
     with open(path,"w") as file:

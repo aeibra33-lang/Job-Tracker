@@ -1,0 +1,18 @@
+[
+  {
+    "ID": 1,
+    "company": "TESLA",
+    "role": "AI Engineer",
+    "location": "USA",
+    "salary": 990,
+    "status": "Accepted"
+  },
+  {
+    "ID": 2,
+    "company": "Amazon",
+    "role": "Software Engineer",
+    "location": "Australia",
+    "salary": 700,
+    "status": "Accepted"
+  }
+]

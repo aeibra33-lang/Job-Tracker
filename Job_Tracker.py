@@ -12,7 +12,7 @@ all_jobs=[]
 all_jobs=load()
 while True: 
         print("-----------------------------------------")   
-        print("\n1) Add job\n""2) View jobs\n""3) Search job\n""4) Update job\n""5) Delete job\n""6) Exit\n")
+        print("\n1) Add a job\n""2) View jobs\n""3) Search job\n""4) Update job\n""5) Delete job\n""6) Exit\n")
         try:
             option=int(input("Choose a number: "))
         except ValueError:
